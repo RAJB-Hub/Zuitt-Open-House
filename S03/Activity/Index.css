@@ -1,0 +1,90 @@
+/*
+*/
+/* Universal Selector*/
+*{
+	font-family: "Helvetica", monospace;
+}
+/* Type Selector */
+/* <h1> - used to target elements with a specified type/tag */
+body {
+	background-image: url(https://archives.bulbagarden.net/media/upload/a/ac/Hisui_anime.png);
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+section{text-align: center
+}
+/* Class Selector
+	- To use a class selector, add a period before the name of the target class
+	.className
+*/
+.Nav-link{
+font-size: 18px;
+text-decoration-color: brown;
+margin-left: auto;
+margin-right: auto;
+}
+#Landing{
+	text-align: center;
+}
+#Profile{
+	height: 300px;
+	width: 300px;
+	margin-top: auto;
+	margin-bottom: auto;
+}
+#Name{
+	margin-top: auto;
+	margin-bottom: auto;
+}
+#Title{
+	margin-top: auto;
+	margin-bottom: auto;
+}
+#Intro{
+	width: 200px;
+	margin: auto;
+}
+nav{
+background-color: beige;
+text-align: center;
+/*padding-property that allows us to add a space within an element*/
+padding: 16px;
+margin-bottom: 4px;
+}
+#Tools{
+	text-align: center;
+	margin-top: auto;
+	margin-bottom: auto;
+}
+#Tools-Title{
+	margin-bottom: auto;
+}
+.Tools-Img{
+	height: 100px;
+	width: 100px;
+	margin-left: auto;
+	margin-right: auto;
+}
+#Projects{
+	text-align: center;
+}
+.Card{
+	background-color:#9dc183;
+	height: 400px;
+	width:600px;
+	margin-left: auto;
+	margin-right: auto;
+}
+.Card-Img{
+	height: 350px;
+	width: 350px;
+}
+#Contact{
+	text-align: center;
+	padding: 16px
+	margin-top:4px;
+	background-color: skyblue;
+	text-decoration-color: brown;
+}
+/*s/
+/*ID Selector-to use it, add a hash/pound sign before the name of the target class*/
