@@ -1,6 +1,7 @@
 /*
 */
 /* Universal Selector*/
+* /*CSS Reset*/
 *{
 	font-family: "Helvetica", monospace;
 }
@@ -13,36 +14,38 @@ body {
 }
 section{text-align: center
 }
+a{text-decoration: none;}
 /* Class Selector
 	- To use a class selector, add a period before the name of the target class
 	.className
 */
-.Nav-link{
+.nav-link{
 font-size: 18px;
 text-decoration-color: brown;
-margin-left: auto;
-margin-right: auto;
+margin-left: 4px;
+margin-right: 4px;
 }
-#Landing{
+#landing{
 	text-align: center;
 }
-#Profile{
+#profile{
 	height: 300px;
 	width: 300px;
-	margin-top: auto;
-	margin-bottom: auto;
+	margin-top: 4px;
+	margin-bottom: 4px;
 }
-#Name{
-	margin-top: auto;
-	margin-bottom: auto;
+#name{
+	margin-top: 4px;
+	margin-bottom: 4px;
 }
-#Title{
-	margin-top: auto;
-	margin-bottom: auto;
+#title{
+	margin-top: 4px;
+	margin-bottom: 4px;
 }
-#Intro{
+.intro{
 	width: 200px;
-	margin: auto;
+	margin: 4px;
+	text-align: center;
 }
 nav{
 background-color: beige;
@@ -51,38 +54,41 @@ text-align: center;
 padding: 16px;
 margin-bottom: 4px;
 }
-#Tools{
+#tools{
 	text-align: center;
-	margin-top: auto;
-	margin-bottom: auto;
+	margin-top: 4px;
+	margin-bottom: 4px;
 }
-#Tools-Title{
-	margin-bottom: auto;
+#tools-title{
+	margin-bottom: 4px;
 }
-.Tools-Img{
+.tools-img{
 	height: 100px;
 	width: 100px;
-	margin-left: auto;
-	margin-right: auto;
+	margin-left: 4px;
+	margin-right: 4px;
 }
-#Projects{
+#projects{
 	text-align: center;
+	padding-bottom: 1rem;
 }
-.Card{
+.card{
 	background-color:#9dc183;
 	height: 400px;
 	width:600px;
-	margin-left: auto;
-	margin-right: auto;
+	margin-left: 4px;
+	margin-right: 4px;
+	margin: auto;
 }
-.Card-Img{
+.card-img{
 	height: 350px;
 	width: 350px;
+	margin: auto;
 }
-#Contact{
+#contact{
 	text-align: center;
 	padding: 16px
-	margin-top:4px;
+	margin-top: 4px;
 	background-color: skyblue;
 	text-decoration-color: brown;
 }
